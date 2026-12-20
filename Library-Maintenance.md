@@ -8,13 +8,15 @@ These commands are on the **File** menu.
 
 ## Backup and restore
 
-**Backup library...** writes a backup into an empty folder outside the library. The backup contains the library files, `library.db`, `settings.json`, and a `manifest.json`. Thumbnail cache, `debug.log`, and import temp files are left out.
+**Backup library...** writes a backup into an empty folder outside the library. The backup contains the library files, `library.db`, `settings.json`, `printers.json` (non-secret printer fields), and a `manifest.json`. Thumbnail cache, `debug.log`, import temp files, and Windows Credential Manager secrets are left out. After restore on another PC, re-enter each printer access code or API key in **View → Printers…**.
 
 **Import backup...** asks for the backup folder, then for an empty folder where the restored files should live. On the first-launch screen, a folder you already chose is used as that destination. The restore copies the library files, replaces the catalog, and clears thumbnail status so thumbnails can be generated again.
 
 ## Rescan
 
-**Rescan library** walks the library folder.
+**Rescan library** (File menu) walks the entire library folder.
+
+Right-click the **library root** or a **folder** in the left tree, or a **folder tile/row** in the main grid, and choose **Rescan** to walk that folder (or the whole library from the root row). Right-click **empty space** in the main grid and choose **Rescan** to rescan the folder you are currently browsing (or the whole library when you are at the library root).
 
 - Folders and supported files that are on disk but not in the catalog are added.
 - A catalog file whose contents are found at a new path is updated to that path.
